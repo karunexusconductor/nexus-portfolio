@@ -1,5 +1,9 @@
 # Gas Pulse MCP demo
 
+[![mcptry](https://mcptry.com/badge/com.nexusconductor/gas-pulse)](https://mcptry.com/servers/com.nexusconductor/gas-pulse)
+
+The live hosted Gas Pulse connector is `https://gas-pulse.nexusconductor.com/mcp` (official MCP Registry: `com.nexusconductor/gas-pulse`); the badge shows its independent live status.
+
 A small Python MCP server that returns a structured, read-only Base gas observation. Use it to learn how a client discovers a tool, validates inputs and handles stale data. The server uses a synthetic fixture and makes no network calls.
 
 ## Quickstart
